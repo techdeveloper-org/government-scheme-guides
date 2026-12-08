@@ -14,7 +14,7 @@ Plain-language guides that tell an Indian applicant whether they qualify for MUD
 
 ## The problem
 
-Plain-language guides that tell an Indian applicant whether they qualify for MUDRA, PMEGP, PM SVANidhi or CGTMSE — and why applications actually get rejected.
+Scheme rules are public but unusable. The PDFs are dense, the portals skip the counter, and no eligibility page mentions the document that actually gets an application turned away. Applicants pay agents thousands of rupees to navigate information that should have been free and clear.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
