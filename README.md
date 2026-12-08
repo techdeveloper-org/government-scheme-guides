@@ -1,6 +1,8 @@
-# 01 — Government-Scheme Citizen Guides (MUDRA / PMEGP / PM SVANidhi / CGTMSE)
+# Government Scheme Citizen Guides
 
-> One product repo in the [AI Knowledge Products India](https://github.com/techdeveloper-org/AI-Ebooks-India) portfolio.
+Plain-language guides that tell an Indian applicant whether they qualify for MUDRA, PMEGP, PM SVANidhi or CGTMSE — and why applications actually get rejected.
+
+## Status
 
 | | |
 |---|---|
@@ -10,12 +12,22 @@
 | **Price** | ₹249 Kindle · ₹999–1,499 "application kit" direct |
 | **Status** | Phase 4. Biggest gap in the portfolio, worst founder-fit today |
 
-## What this repo contains
+## The problem
+
+Plain-language guides that tell an Indian applicant whether they qualify for MUDRA, PMEGP, PM SVANidhi or CGTMSE — and why applications actually get rejected.
+
+The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
+
+## What we are building
+
+A ₹249 guide per scheme plus a free eligibility checker, backed by a rejection-reason corpus gathered from real applicants and branch staff.
+
+## Repo layout
 
 | Path | Purpose |
 |---|---|
-| [`PLAYBOOK.md`](PLAYBOOK.md) | Full product playbook: problem, buyer, AI solution, scope, economics, moat, go-to-market, risks, validation gates, build plan |
-| `research/` | Source corpus, competitor notes, interview transcripts, search-volume data |
+| [`PLAYBOOK.md`](PLAYBOOK.md) | Full product playbook and validation gates |
+| `research/` | Source corpus, competitor notes, interviews, search data |
 | `drafts/` | Manuscript and chapter drafts |
 | `assets/` | Covers, sales copy, screenshots, pricing sheets |
 
@@ -23,8 +35,18 @@
 
 Top India pick after the December 2026 re-validation. Do not start production until the field-research budget and the statutory verification layer exist.
 
+## Evidence legend
+
+- **[S]** sourced — named primary or reputable secondary source
+- **[D]** directional — vendor blog, aggregator, forum signal
+- **[A]** assumption — our own planning figure
+
 ## Working rules
 
 1. Every checkable claim gets a source line and a checked-on date.
 2. No production starts until the demand gate passes: 100+ emails in 14 days from a free artefact, organic only.
 3. Do not ship a title without a direct-sale companion.
+
+## License
+
+All rights reserved. This is a business playbook, not an open-source release.

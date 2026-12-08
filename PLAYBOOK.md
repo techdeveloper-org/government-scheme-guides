@@ -11,7 +11,7 @@
 | **Format** | Series of 5–8 titles, one per scheme, English + Hindi |
 | **Status** | Phase 4. Biggest gap in the portfolio, worst founder-fit today |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -153,7 +153,7 @@ Pick the scheme with the widest applicant base and clearest documentation. **MUD
 PMEGP · PM SVANidhi · CGTMSE · Stand-Up India · PM Vishwakarma. **Roughly 60% of the structure and the pipeline is reused per title [A]** — chapters 1, 2, 4 and 6 are the same skeleton with different content.
 
 ### The direct-sale tier — ₹999–1,499
-This is where the money is (see [README §10.3](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#103-break-even-which-is-the-only-number-that-matters)):
+This is where the money is (see [README §10.3](README.md):
 - Fillable form templates and a document checklist
 - A business-plan/project-report template banks actually accept
 - Eligibility self-check spreadsheet
@@ -307,4 +307,4 @@ flowchart LR
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [02 — Vernacular Layer](02-vernacular-edition-layer.md) · [04 — Freelancer GST/ITR](04-freelancer-gst-itr-guides.md) · [SaaS 04 — Receivables Agent](../../AI-SaaS-India/services/04-msme-receivables-recovery-agent.md)*
+*Related: [Playbook README](README.md · [02 — Vernacular Layer](02-vernacular-edition-layer.md) · [04 — Freelancer GST/ITR](04-freelancer-gst-itr-guides.md) · [SaaS 04 — Receivables Agent](../../AI-SaaS-India/services/04-msme-receivables-recovery-agent.md)*
